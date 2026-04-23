@@ -1,0 +1,1002 @@
+[
+{
+"text": "Где тут рецепт шарлотки?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Подскажите, какой чай лучше пить перед сном?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Алло, это стоматология?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Мне бы записаться к терапевту на пятницу.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Кто забрал мой зонт из подъезда?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "У вас продаются запчасти на велосипед?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Добрый вечер, а во сколько начинается концерт на площади?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Случайно сюда попал, игнорируйте.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Приветик, как настроение сегодня?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "ммм понятно",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Эй, народ, кто из Казани тут?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Куплю гараж недорого, писать в личку.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Продам диван, почти новый, самовывоз.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Заработок без вложений, пишите.",
+"category": "other",
+"priority": "medium"
+},
+{
+"text": "Срочно пишите мне в мессенджер, есть суперпредложение.",
+"category": "other",
+"priority": "medium"
+},
+{
+"text": "Вы мне вчера звонили или я ошибся номером?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Как засолить огурцы по-быстрому?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Сынок, я не туда, наверное, написала, извините.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Девочки, где купить хорошие нитки для вязания?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Мне просто скучно, давайте поговорим.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "абвгд ежь",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Куку",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Это чат соседей дома номер 14?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Кто знает, когда отключат отопление в городе?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Помогите выбрать кличку котёнку.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Где рядом заказать пиццу?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Кто смотрел новый сериал, стоит ли начинать?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Скажите, сколько варить гречку, я всё забываю.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Вы не подскажете расписание электричек до Твери?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Ой, случайно отправил сообщение не туда.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Продаю курсы по успеху, мест осталось мало.",
+"category": "other",
+"priority": "medium"
+},
+{
+"text": "Всем привет, кто играет в доту вечером?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "А правда, что завтра дождь будет?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Я ищу мастера, чтобы починить табуретку.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Можно ли кошкам давать тыкву?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Тут кто-нибудь отвечает вообще или чат мёртвый?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "ЛОЛ, ну и тишина тут.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Мне нужен номер такси в аэропорт.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Подскажите, где лучше купить тюльпаны к празднику?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Здравствуйте, милые люди, как удалить запах краски с балкона?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Привет, это группа родителей 8Б?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Пришлите прайс на окна ПВХ, опт и розница.",
+"category": "other",
+"priority": "medium"
+},
+{
+"text": "У нас акция века, приводите друзей и получайте бонусы.",
+"category": "other",
+"priority": "medium"
+},
+{
+"text": "Вы вообще чем тут занимаетесь, я не понял.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Оставьте свой номер, расскажу про бизнес.",
+"category": "other",
+"priority": "medium"
+},
+{
+"text": "Срочно вступайте в мою команду, доход от 3000 в день.",
+"category": "other",
+"priority": "medium"
+},
+{
+"text": "Где взять хорошую рассаду помидоров?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Подскажите, какой порошок лучше для белых вещей?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Это Владимир? Ты обещал перезвонить.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Я потерял ключи с синим брелоком, никто не видел?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Доброе утро, молодые люди, как у вас дела?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Мне бы узнать, как варенье не засахарить.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Чё как, народ?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Ну всё, я пошёл спать.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "У кого есть лишний кабачок с дачи?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Ищу попутчика до Самары на выходных.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Вашему бизнесу нужен поток клиентов, напишите мне прямо сейчас.",
+"category": "other",
+"priority": "medium"
+},
+{
+"text": "Могу предложить продвижение в соцсетях, очень дёшево.",
+"category": "other",
+"priority": "medium"
+},
+{
+"text": "Где лучше погулять вечером в Ярославле?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Какой фильм включить бабушке, чтобы ей понравилось?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Это вообще живой человек читает?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Эээээээ",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Хочу просто пожаловаться на погоду, она ужасная.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Обменяю банки с вареньем на яблоки.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Кто знает хороший санаторий для мамы?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Ребята, не теряйте время, у меня для вас суперсхема заработка.",
+"category": "other",
+"priority": "medium"
+},
+{
+"text": "Срочно переведите это сообщение всем знакомым, иначе пожалеете.",
+"category": "other",
+"priority": "medium"
+},
+{
+"text": "У меня кот опять залез в шкаф, что делать?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "А где купить нормальные тапочки 46 размера?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Простите, я хотела написать внучке, а попала сюда.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Кто-нибудь умеет точить ножи дома?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Когда лучше сажать укроп на балконе?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Подскажите, какую книгу взять в поезд.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "У кого есть рецепт мягких сырников без манки?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Напишите мне, если хотите быстро раскрутить канал.",
+"category": "other",
+"priority": "medium"
+},
+{
+"text": "А кто победил вчера в матче?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Мне нужен совет по выбору термоса.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Эй, вы чё молчите, ответьте хоть кто-то.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Переходите ко мне в канал, там подарки и розыгрыш.",
+"category": "other",
+"priority": "medium"
+},
+{
+"text": "Это секция по шахматам?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Куплю старые монеты СССР.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Что делать, если фикус сбрасывает листья?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "А можно просто пообщаться ни о чём?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Скажите, где в городе вкусные беляши.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Вы кто вообще такие?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Отправляю тестовое сообщение.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Просто набор слов: лампа, море, автобус, кекс.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "ало ало проверка связи",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Нужен мастер по натяжным потолкам, есть контакты?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Уважаемые, подскажите, как вывести пятно от свёклы.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Почему люди такие шумные соседи, вот вопрос века.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Кто забыл пакет с яблоками у лавочки?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Я не понял, это куда я попал?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Всем, кто хочет заработать на дому, пишите без промедления.",
+"category": "other",
+"priority": "medium"
+},
+{
+"text": "Подписывайтесь на мой блог про огород и курочек.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Надо срочно придумать тост на юбилей.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Кто знает, где чинят старые часы с кукушкой?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Привет, брат, ты сегодня приедешь?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Здесь принимают заявки на участие в ярмарке?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Слишком скучно, расскажите анекдот.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Кто-нибудь выращивал лимон на подоконнике?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Подскажите нормальный корм для волнистого попугая.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Не туда написал, сорян.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Слушайте, а какой плед теплее: шерсть или флис?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Ищу учителя по баяну для деда.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "У меня есть предложение для вашего бизнеса, ответ нужен срочно.",
+"category": "other",
+"priority": "medium"
+},
+{
+"text": "Реклама на миллион просмотров, пишите прямо сейчас.",
+"category": "other",
+"priority": "medium"
+},
+{
+"text": "Вы все мошенники, читать противно, но ладно, это не вам.",
+"category": "other",
+"priority": "medium"
+},
+{
+"text": "Помогите выбрать подарок свекрови, у меня паника.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Где купить большие горшки для цветов?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Ау, тут есть кто живой?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Мне кажется, я опять ошибся окном чата.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Бабушка просит узнать, как варить компот из сухофруктов.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "У кого можно взять напрокат раскладушку на пару дней?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Подскажите, где поблизости есть рыболовный магазин.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Йо, кто катает на скейте в центре?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Скиньте мем какой-нибудь, грустно.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Я продаю базу клиентов, очень выгодно.",
+"category": "other",
+"priority": "medium"
+},
+{
+"text": "Лучшее предложение месяца, реклама у блогеров по смешной цене.",
+"category": "other",
+"priority": "medium"
+},
+{
+"text": "Вопрос века: что приготовить из трёх картошин и одной морковки?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Добрый день, это, случайно, не ЖЭК?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Моему псу нужен дождевик, где брали?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Кто заберёт старый телевизор самовывозом?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Спасибо, уже не актуально, не туда написал.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "А зачем вообще люди гладят носки?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Есть здесь кто из Новосибирска?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Нужен совет: как отучить кота будить в пять утра?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Я хочу предложить вам франшизу века, окупаемость космос.",
+"category": "other",
+"priority": "medium"
+},
+{
+"text": "Скажите, пожалуйста, когда лучше квасить капусту.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Мне нужен хороший стишок для утренника.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "А можно у вас купить мёд?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Тут кто-то знает, как пришить пуговицу, чтобы держалась?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Я нечаянно нажал не туда и вот пишу сюда.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Почему хлеб так быстро черствеет?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Разыскиваю репетитора по аккордеону для соседа.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Всем срочно в личку, раздаю доступ к секретной методике продаж.",
+"category": "other",
+"priority": "medium"
+},
+{
+"text": "Это сообщение ничего не значит, просто проверяю клавиатуру.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "лдщпфывапр",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "У кого есть опыт с теплицей на балконе?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Здравствуйте, подскажите, где купить хорошие валенки.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Кто вчера оставил самокат у пятого подъезда?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Эй, администрация вселенной, почему понедельник такой длинный?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Подскажите, где найти тамаду на свадьбу племяннице.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Хочу обсудить, почему голуби такие наглые.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Алло, это химчистка ковров?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Ищу человека, который умеет чинить музыкальные шкатулки.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Могу разместить вашу рекламу в 500 чатах за один вечер.",
+"category": "other",
+"priority": "medium"
+},
+{
+"text": "Кто подскажет, как отпугнуть ворон с дачи?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Случайный набор: солнце, тапок, редис, маршрутка.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Молодёжь, как сейчас модно носить панаму?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Простите великодушно, я хотела спросить про давление в шинах у зятя.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Не могу решить, какой пирог печь: яблочный или с капустой.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Купон на скидку в мой магазин, пишите скорее.",
+"category": "other",
+"priority": "medium"
+},
+{
+"text": "Есть желающие вступить в закрытый клуб предпринимателей?",
+"category": "other",
+"priority": "medium"
+},
+{
+"text": "Ребята, кто знает, как снять старые обои без нервов?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "А у вас тут можно обсудить судьбу человечества?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Кто в курсе, почему петрушка на окне желтеет?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Здравствуйте, это не библиотека случайно?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Ха-ха, я просто тестирую автозамену телефона.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Не отвечайте, я уже понял, что ошибся.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Мне кажется, мой чайник свистит слишком печально.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Хочу купить козу, может кто подскажет где.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Выиграй айфон, напиши мне прямо сейчас и узнай как.",
+"category": "other",
+"priority": "medium"
+},
+{
+"text": "Срочное коммерческое предложение по продвижению ваших услуг.",
+"category": "other",
+"priority": "medium"
+},
+{
+"text": "Подскажите, как аккуратно упаковать сервиз для переезда.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Кто знает, где берут хорошие семена укропа?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Это чат по настольным играм или я опять перепутал?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Как убрать скрип у двери без мастера?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Есть тут любители собирать грибы?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Я ищу потерянную серую варежку ребёнка.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Прошу прощения, набрала не тот адрес, с кем не бывает.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Могу помочь раскрутить кафе через отзывы и посты.",
+"category": "other",
+"priority": "medium"
+},
+{
+"text": "Привет всем, я новенький, о чём здесь вообще болтают?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Просто отправляю смайлик мысленно :)",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Кто помнит, сколько соли в литровую банку огурцов?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Подскажите, как выбрать удобную трость для дедушки.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Я продаю чудо-курс, после которого все станут богатыми.",
+"category": "other",
+"priority": "medium"
+},
+{
+"text": "А есть у кого выкройка фартука для кухни?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Почему у герани сохнут края листьев?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Мне срочно нужен совет, какой плед подарить тёще.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Доброй ночи, случайные люди из интернета.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Что лучше посадить на теневой стороне участка?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "ЭТО РЕКЛАМА МОЕГО КАНАЛА, ПОДПИСЫВАЙТЕСЬ НЕМЕДЛЕННО.",
+"category": "other",
+"priority": "medium"
+},
+{
+"text": "У вас тут обсуждают рассаду или я ошибся дверью?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Мне бы узнать, где продают формочки для пряников.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Странный день, решил написать сюда просто так.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Кто-нибудь сушил яблоки в духовке, получается нормально?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Алло, это нотариус?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Ну и зачем я вообще это отправил.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Ищу дачный столик, может у кого стоит без дела.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Мы запускаем уникальную партнёрскую программу, ответьте срочно.",
+"category": "other",
+"priority": "medium"
+},
+{
+"text": "Скажите, пожалуйста, как избавиться от муравьёв на веранде.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Я не ругаюсь, но спамить буду, пока не ответят.",
+"category": "other",
+"priority": "medium"
+},
+{
+"text": "Тут есть люди старше семидесяти, хочу спросить про давление, ой, наверное, не сюда.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Подскажите, где купить хороший фонарик для рыбалки.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Напишите мне все, кому нужен дополнительный доход с телефона.",
+"category": "other",
+"priority": "medium"
+},
+{
+"text": "Хочу обсудить, почему кошки лучше будильников.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Проверка, проверка, если кто слышит — моргните.",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Уважаемые, кто знает, как хранить морковь до зимы?",
+"category": "other",
+"priority": "low"
+},
+{
+"text": "Это явно не тот чат, но раз уж написал...",
+"category": "other",
+"priority": "low"
+}
+]
